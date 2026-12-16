@@ -126,3 +126,32 @@ window.addEventListener("scroll", () => {
 backToTop.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
+
+//Background music control
+const music = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+
+if (music && musicButton) {
+  musicButton.addEventListener("click", function(){
+    if (music.paused) {
+      music.play();
+      musicButton.textContent = "Turn Music Off";
+  }
+  else { 
+    music.pause();
+    musicButton.textContent = "Turn Music On";
+  }
+});
+}
+
+const promptButton=document.getElementById("promptButton");
+if(promptButton){
+  promptButton.addEventListener("click", function(){
+    const visitor=prompt("Please enter your name:");
+    if(visitor&&visitor.trim()!==""){
+      alert(`Welcome,"+ visitor+"!");}
+        else{
+          alert("please enter your name");}
+      });
+      }
+    

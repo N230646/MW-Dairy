@@ -106,6 +106,48 @@
       </div>
     </section>
 
+    <!--linking google fonts-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&dispay=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!--adding video and audio and youtube links-->
+<section id="media" class="media-section">
+   <h2> Our Dairy Experience </h2>
+   <p> Discover the freshness of Milky Way Dairy </p>
+   <h3 style="color:#287a45;text-align:center;">Listen to our Dairy Music </h3>
+
+   <audio id="backgroundMusic" controls loop>
+      <source src="\audio\flute.mpeg" type="audio/mpeg"> Your browser does not support audio.</audio>
+    <button id="musicButton" type="button">Turn Music on</button>
+    <h3>Our Dairy Introduction</h3>
+    <video controls width="500" poster="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlPuGRtAGu-pucIQ057A-ermpi58CHfpWsBjGR_pHJqg&s">
+      <source src="\video\manifest.json" type="video/mp4"> Your browser does not support does not support video.
+    </video>
+    <h3> Watch Dairy Farming</h3>
+
+    <iframe width="560" height="315" src="https://youtu.be/LT9kzvUfvsk?si=mPi4g-hd9KNYS7xo" title="YouTube video player" allowfullscreen loading="lazy"></iframe>
+  
+    </div>
+<section>
+<!--adding location-->
+  <section id="location">
+    <h2>Find Our Dairy</h2>
+    <iframe src="https://www.google.com/maps?q=Nuzvid,Andhra%20pradesh&output=embed"
+      width="100%"
+      height="350"
+      title="Milky Way Dairy location map"
+      loading="lazy"></iframe>
+  </section>
+
+  <!--javascript inline-->
+  <button onclick="alert('Welcome to Milky Way Dairy')">Welcome Message</button>
+
+
+  <button id="promptButton" type="button">Enter Your Name</button>
+  
+
      <section class="find-us section-pad" id="find-us">
       <div class="container find-grid">
         <div>
@@ -163,7 +205,20 @@
       <a href="#top" class="back-top-link">Back to Top ↑</a>
       <p class="copyright">© <span id="year"></span> Milky Way Dairy. Student project.</p>
     </div>
+    <i class="fa-solid fa-cow"></i>
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-milk"></i>
+    <i class="fa-brands fa-instagram"></i>
+    
   </footer>
   <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script>
+    function showThanks(){
+      alert("Thank you for visiting Milky Way Dairy! ");
+    }
+  </script>
+  <button onclick="showThanks()">Say Thanks</button>
 </body>
 </html>
+
