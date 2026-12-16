@@ -1,224 +1,532 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Milky Way Dairy - fresh milk, curd, paneer and dairy products.">
-  <title>Milky Way Dairy | Freshness Delivered Daily</title>
-  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Milky Way Dairy - Fresh milk, curd, paneer and dairy products.">
+
+    <title>Milky Way Dairy | Freshness Delivered Daily</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+    <!--lotei-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script scr="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.4/dist/dotlottie-wc.js" type="module"></script>
+
 </head>
+
 <body>
-  <header class="site-header" id="top">
-    <nav class="navbar container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Milky Way Dairy home">
-        <img src="images/logo.svg" alt="Milky Way Dairy logo">
-        <span>Milky Way <small>DAIRY 3.0 </small></span>
-      </a>
-      <button class="menu-button" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#products">Products</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <span class="cart-count" id="cartCount">Cart (0)</span>
-        <button class="theme-button" id="themeButton" type="button" aria-label="Switch theme">☾</button>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero section-pad" id="home">
-      <div class="container hero-content">
-        <div class="hero-copy">
-          <p class="eyebrow">PURE • FRESH • NATURAL</p>
-          <h1>Goodness that<br><span>comes from nature.</span></h1>
-          <p class="hero-text">Welcome to Milky Way Dairy — your everyday destination for fresh and delicious dairy essentials.</p>
-          <p class="greeting" id="greeting">Fresh goodness is ready for you!</p>
-          <a class="button button-primary" href="#products">Explore Products <span>→</span></a>
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header" id="top">
+
+        <nav class="navbar container">
+
+            <a class="brand" href="#home">
+                <img src="images/logo.svg" alt="Milky Way Dairy Logo">
+                <span>Milky Way
+                    <small>DAIRY 3.0</small>
+                </span>
+            </a>
+
+            <button class="menu-button" id="menuButton"
+                type="button" aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#products">Products</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#media">Media</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <span class="cart-count" id="cartCount">Cart (0)</span>
+
+                <button class="theme-button" id="themeButton"
+                    type="button" aria-label="Switch theme">
+                    ☾
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="hero section-pad" id="home">
+
+            <div class="container hero-content">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">PURE • FRESH • NATURAL</p>
+
+                    <h1>
+                        Goodness that<br>
+                        <span>comes from nature.</span>
+                    </h1>
+
+                    <p class="hero-text">
+                        Welcome to Milky Way Dairy — your everyday
+                        destination for fresh and delicious dairy essentials.
+                    </p>
+
+                    <p class="greeting" id="greeting">
+                        Fresh goodness is ready for you!
+                    </p>
+
+                    <a class="button button-primary" href="#products">
+                        Explore Products →
+                    </a>
+
+                </div>
+
+                <div class="hero-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85"
+                        alt="Fresh milk being poured into a glass">
+
+                    <div class="image-note">
+                        Fresh from our dairy to your home
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-pad" id="about">
+
+            <div class="container about-grid">
+
+                <div>
+
+                    <p class="eyebrow">OUR STORY</p>
+
+                    <h2>Simple goodness, every day.</h2>
+
+                    <p>
+                        At Milky Way Dairy, we believe that good food
+                        begins with care. We bring everyday dairy favourites
+                        to your table with a focus on freshness, quality
+                        and friendly service.
+                    </p>
+
+                    <h3>Why choose us?</h3>
+
+                    <ul class="check-list">
+                        <li>Fresh dairy essentials for daily use</li>
+                        <li>Quality-focused preparation and handling</li>
+                        <li>Carefully packed products</li>
+                        <li>Friendly service and convenient ordering</li>
+                    </ul>
+
+                </div>
+
+                <div class="how-card">
+
+                    <h3>How it works</h3>
+
+                    <ol>
+                        <li>
+                            <strong>Choose</strong>
+                            <span>Browse your favourite dairy products.</span>
+                        </li>
+
+                        <li>
+                            <strong>Enquire</strong>
+                            <span>Send your product and quantity request.</span>
+                        </li>
+
+                        <li>
+                            <strong>Enjoy</strong>
+                            <span>We will contact you to confirm the order.</span>
+                        </li>
+                    </ol>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PRODUCTS SECTION -->
+        <section class="products section-pad" id="products">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">FRESH PICKS</p>
+                        <h2>Our Dairy Products</h2>
+                    </div>
+
+                    <p>Everyday favourites for your family.</p>
+
+                </div>
+
+                <div class="product-grid" id="productGrid"
+                    aria-live="polite">
+                </div>
+
+                <p class="cart-message" id="cartMessage">
+                    Choose a product to add it to your cart.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- PRICING SECTION -->
+        <section class="pricing section-pad" id="pricing">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">CLEAR & SIMPLE</p>
+                        <h2>Price List</h2>
+                    </div>
+
+                    <p>Sample prices for this student project.</p>
+
+                </div>
+
+                <div class="table-wrap">
+
+                    <table>
+
+                        <caption>Milky Way Dairy Product Price List</caption>
+
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Quantity</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Fresh Milk</td>
+                                <td>1 Litre</td>
+                                <td>₹60</td>
+                            </tr>
+
+                            <tr>
+                                <td>Curd</td>
+                                <td>500 g</td>
+                                <td>₹35</td>
+                            </tr>
+
+                            <tr>
+                                <td>Paneer</td>
+                                <td>200 g</td>
+                                <td>₹90</td>
+                            </tr>
+
+                            <tr>
+                                <td>Ghee</td>
+                                <td>200 ml</td>
+                                <td>₹160</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p class="price-note">
+                    Note: Prices are illustrative.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- AUDIO AND VIDEO SECTION -->
+        <section id="media" class="media-section section-pad">
+
+            <div class="container">
+
+                <p class="eyebrow">OUR DAIRY EXPERIENCE</p>
+
+                <h2>Discover Our Dairy</h2>
+
+                <p>
+                    Discover the freshness of Milky Way Dairy.
+                </p>
+
+                <!-- AUDIO -->
+                <h3>Listen to Our Dairy Music</h3>
+
+                <audio id="backgroundMusic" controls loop>
+                    <source src="audio/flute.mpeg" type="audio/mpeg">
+                    Your browser does not support audio.
+                </audio>
+
+                <button id="musicButton" type="button">
+                    Turn Music On
+                </button>
+
+
+                <!-- VIDEO -->
+                <h3>Our Dairy Introduction</h3>
+
+                <video controls width="500"
+                    poster="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=800&q=80">
+
+                    <source src="./video/milk.mp4" type="video/mp4">
+
+                    Your browser does not support video.
+
+                </video>
+
+
+                <!-- YOUTUBE VIDEO -->
+                <h3>Watch Dairy Farming</h3>
+
+                <div class="youtube-video">
+
+                    <iframe
+                        src="https://www.youtube.com/embed/LT9kzvUfvsk"
+                        title="Dairy Farming Video"
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+
+                </div>
+
+            </div>
+            <dotlottie-wc
+                src="./animation/manifest.lottie"
+                autoplay
+                loop
+                class="lottie-animation">
+                </dotlottie-wc>
+        </section>
+
+
+        <!-- LOCATION SECTION -->
+        <section id="location" class="location-section section-pad">
+
+            <div class="container">
+
+                <p class="eyebrow">FIND US</p>
+
+                <h2>Find Our Dairy</h2>
+
+                <p>Visit Milky Way Dairy in Nuzvid.</p>
+
+                <iframe
+                    src="https://www.google.com/maps?q=Nuzvid,Andhra%20Pradesh&output=embed"
+                    width="100%"
+                    height="350"
+                    title="Milky Way Dairy Location Map"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+        </section>
+
+
+        <!-- JAVASCRIPT ALERT AND PROMPT -->
+        <section class="welcome-section">
+
+            <h2>Welcome to Milky Way Dairy</h2>
+
+            <button class="button button-primary"
+                id="welcomeButton" type="button">
+                Welcome Message
+            </button>
+
+            <button class="button button-primary"
+                id="promptButton" type="button">
+                Enter Your Name
+            </button>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section-pad" id="contact">
+
+            <div class="container contact-grid">
+
+                <div>
+
+                    <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+
+                    <h2>Send an Enquiry</h2>
+
+                    <p>
+                        Fill in the form and we will get back to you.
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        <a class="text-link"
+                            href="mailto:hello@milkywaydairy.example">
+                            hello@milkywaydairy.example
+                        </a>
+                    </p>
+
+                    <p><strong>Social Media:</strong></p>
+
+                    <div class="social-links">
+
+                        <a href="https://www.instagram.com/"
+                            target="_blank" rel="noopener">
+                            Instagram
+                        </a>
+
+                        <a href="https://www.linkedin.com/"
+                            target="_blank" rel="noopener">
+                            LinkedIn
+                        </a>
+
+                        <a href="https://github.com/"
+                            target="_blank" rel="noopener">
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ENQUIRY FORM -->
+                <form id="enquiryForm" novalidate>
+
+                    <div class="form-row">
+
+                        <label for="name">Your Name</label>
+
+                        <input type="text" id="name"
+                            name="name" placeholder="Enter your name">
+
+                        <small class="error" id="nameError"></small>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <label for="email">Email Address</label>
+
+                        <input type="email" id="email"
+                            name="email" placeholder="you@example.com">
+
+                        <small class="error" id="emailError"></small>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea id="message" name="message"
+                            rows="4" placeholder="Tell us what you need..."></textarea>
+
+                        <small class="error" id="messageError"></small>
+
+                    </div>
+
+
+                    <button class="button button-primary" type="submit">
+                        Submit Enquiry
+                    </button>
+
+                    <p class="form-success" id="formSuccess"
+                        role="status">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a class="footer-brand" href="#home">
+                    Milky Way Dairy
+                </a>
+
+                <p>Freshness you can feel. Goodness you can trust.</p>
+
+            </div>
+
+            <a href="#top" class="back-top-link">
+                Back to Top ↑
+            </a>
+
+            <p class="copyright">
+                © <span id="year"></span>
+                Milky Way Dairy. Student Project.
+            </p>
+
         </div>
-        <div class="hero-image">
-          <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85" alt="Fresh milk being poured into a glass">
-          <div class="image-note">Fresh from our dairy to your home</div>
+
+
+        <!-- FONT AWESOME ICONS -->
+        <div class="footer-icons">
+
+            <i class="fa-solid fa-cow"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-glass-water"></i>
+            <i class="fa-brands fa-instagram"></i>
+
         </div>
-      </div>
-    </section>
 
-    <section class="about section-pad" id="about">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">OUR STORY</p>
-          <h2>Simple goodness, every day.</h2>
-          <p>At Milky Way Dairy, we believe that good food begins with care. We bring everyday dairy favourites to your table with a focus on freshness, quality and friendly service.</p>
-          <h3>Why choose us?</h3>
-          <ul class="check-list">
-            <li>Fresh dairy essentials for daily use</li>
-            <li>Quality-focused preparation and handling</li>
-            <li>Carefully packed products</li>
-            <li>Friendly service and convenient ordering</li>
-          </ul>
-        </div>
-        <div class="how-card">
-          <h3>How it works</h3>
-          <ol>
-            <li><strong>Choose</strong><span>Browse your favourite dairy products.</span></li>
-            <li><strong>Enquire</strong><span>Send us your product and quantity request.</span></li>
-            <li><strong>Enjoy</strong><span>We will contact you to confirm the order.</span></li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section class="products section-pad" id="products">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">FRESH PICKS</p><h2>Our Dairy Products</h2></div>
-          <p>Everyday favourites for your family.</p>
-        </div>
-        <div class="product-grid" id="productGrid" aria-live="polite"></div>
-        <p class="cart-message" id="cartMessage" aria-live="polite">Choose a product to add it to your cart.</p>
-      </div>
-    </section>
-
-    <section class="pricing section-pad" id="pricing">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">CLEAR & SIMPLE</p><h2>Price List</h2></div>
-          <p>Sample prices for this student project.</p>
-        </div>
-        <div class="table-wrap">
-          <table>
-            <caption>Milky Way Dairy product price list</caption>
-            <thead><tr><th scope="col">Product</th><th scope="col">Quantity</th><th scope="col">Price</th></tr></thead>
-            <tbody>
-              <tr><td>Fresh Milk</td><td>1 Litre</td><td>₹60</td></tr>
-              <tr><td>Curd</td><td>500 g</td><td>₹35</td></tr>
-              <tr><td>Paneer</td><td>200 g</td><td>₹90</td></tr>
-              <tr><td>Ghee</td><td>200 ml</td><td>₹160</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="price-note">Note: Prices are illustrative and can be changed to match your actual brand plan.</p>
-      </div>
-    </section>
-
-    <!--linking google fonts-->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&dispay=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<!--adding video and audio and youtube links-->
-<section id="media" class="media-section">
-   <h2> Our Dairy Experience </h2>
-   <p> Discover the freshness of Milky Way Dairy </p>
-   <h3 style="color:#287a45;text-align:center;">Listen to our Dairy Music </h3>
-
-   <audio id="backgroundMusic" controls loop>
-      <source src="\audio\flute.mpeg" type="audio/mpeg"> Your browser does not support audio.</audio>
-    <button id="musicButton" type="button">Turn Music on</button>
-    <h3>Our Dairy Introduction</h3>
-    <video controls width="500" poster="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlPuGRtAGu-pucIQ057A-ermpi58CHfpWsBjGR_pHJqg&s">
-      <source src="\video\manifest.json" type="video/mp4"> Your browser does not support does not support video.
-    </video>
-    <h3> Watch Dairy Farming</h3>
-
-    <iframe width="560" height="315" src="https://youtu.be/LT9kzvUfvsk?si=mPi4g-hd9KNYS7xo" title="YouTube video player" allowfullscreen loading="lazy"></iframe>
-  
-    </div>
-<section>
-<!--adding location-->
-  <section id="location">
-    <h2>Find Our Dairy</h2>
-    <iframe src="https://www.google.com/maps?q=Nuzvid,Andhra%20pradesh&output=embed"
-      width="100%"
-      height="350"
-      title="Milky Way Dairy location map"
-      loading="lazy"></iframe>
-  </section>
-
-  <!--javascript inline-->
-  <button onclick="alert('Welcome to Milky Way Dairy')">Welcome Message</button>
+    </footer>
 
 
-  <button id="promptButton" type="button">Enter Your Name</button>
-  
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" class="back-to-top"
+        type="button" aria-label="Back to top">
+        ↑
+    </button>
 
-     <section class="find-us section-pad" id="find-us">
-      <div class="container find-grid">
-        <div>
-          <p class="eyebrow">COME SAY HELLO</p>
-          <h2>Find Milky Way Dairy</h2>
-          <p>Have a question about our products? Contact us using the enquiry form. The map below is a sample location embed; replace it with your own shop location before publishing.</p>
-          <a class="text-link external-link" href="https://www.openstreetmap.org/" target="_blank" rel="noopener">Open map website ↗</a>
-        </div>
-        <div class="map-frame">
-          <iframe title="Sample map showing a location in Vijayawada" src="https://www.openstreetmap.org/export/embed.html?bbox=80.60%2C16.48%2C80.70%2C16.55&layer=mapnik" loading="lazy"></iframe>
-        </div>
-      </div>
-    </section> 
-
-    <section class="contact section-pad" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
-          <h2>Send an Enquiry</h2>
-          <p>Fill in the form and we will get back to you. This demo form validates your details on the page; it does not send data to a server.</p>
-          <p><strong>Email:</strong> <a class="text-link" href="mailto:hello@milkywaydairy.example">hello@milkywaydairy.example</a></p>
-          <p><strong>Social:</strong></p>
-          <div class="social-links">
-            <a class="external-link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
-            <a class="external-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="external-link" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-        <form id="enquiryForm" novalidate>
-          <div class="form-row">
-            <label for="name">Your name</label>
-            <input type="text" id="name" name="name" placeholder="Enter your name">
-            <small class="error" id="nameError"></small>
-          </div>
-          <div class="form-row">
-            <label for="email">Email address</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com">
-            <small class="error" id="emailError"></small>
-          </div>
-          <div class="form-row">
-            <label for="message">Your message</label>
-            <textarea id="message" name="message" rows="4" placeholder="Tell us what you need..."></textarea>
-            <small class="error" id="messageError"></small>
-          </div>
-          <button class="button button-primary" type="submit">Submit Enquiry</button>
-          <p class="form-success" id="formSuccess" role="status"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-content">
-      <div><a class="footer-brand" href="#home">Milky Way Dairy</a><p>Freshness you can feel. Goodness you can trust.</p></div>
-      <a href="#top" class="back-top-link">Back to Top ↑</a>
-      <p class="copyright">© <span id="year"></span> Milky Way Dairy. Student project.</p>
-    </div>
-    <i class="fa-solid fa-cow"></i>
-    <i class="fa-solid fa-cart-shopping"></i>
-    <i class="fa-solid fa-milk"></i>
-    <i class="fa-brands fa-instagram"></i>
-    
-  </footer>
-  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
-
-  <script>
-    function showThanks(){
-      alert("Thank you for visiting Milky Way Dairy! ");
-    }
-  </script>
-  <button onclick="showThanks()">Say Thanks</button>
 </body>
 </html>
-
